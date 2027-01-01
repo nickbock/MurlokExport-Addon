@@ -1,5 +1,5 @@
 ## Interface: 120105
-## Version: 1.7.4
+## Version: 1.7.5
 ## Title: |cff00ccffMurlok|rExport
 ## IconTexture: Interface/AddOns/MurlokExport/Artwork/MurlokExport.tga
 ## Notes: Simple addon to display Murlok.io rated Mythic+ or PvP data

@@ -1,3 +1,6 @@
+### 1.7.5
+- Fixed the addon failing to load with a Lua error in Export.lua ("unexpected symbol near ','") in the most recent daily builds, after Murlok.io changed its data format. Update to the newest build to fix it.
+
 ### 1.7.4
 - The Consumables panel at the Auction House is now part of Gorloc Consumables itself (version 1.1.0 or newer), so it also works without MurlokExport. Update Gorloc Consumables to keep the panel. The Consumables tab in MurlokExport is unchanged.
 
